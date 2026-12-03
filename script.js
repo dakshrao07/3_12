@@ -64,7 +64,7 @@ const replies = [
   'That smile! That is all I wanted 🥰',
   'I knew you were smiling 😌',
   'You are about to say "I hate you", right? 😜',
-  'Keep laughing like this, my princess 👑'
+  'Keep laughing like this, disha ji 👑'
 ];
 let n = 0;
 $('smileBtn').onclick = () => {
